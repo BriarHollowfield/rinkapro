@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!-- build:e4013e2c -->
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Правила користування</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(ellipse at 50% 0%,rgba(17,17,17,.08) 0%,transparent 55%),#ffffff;color:#111111;line-height:1.68;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;padding:36px 16px calc(44px + env(safe-area-inset-bottom))}
+.sheete4013e2c{width:100%;max-width:660px;background:#ffffff;border:1px solid rgba(17,17,17,.08);border-radius:24px;padding:36px 32px 32px;box-shadow:0 24px 60px rgba(0,0,0,.18)}
+.badgee4013e2c{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#111111;border:1px solid #111111;border-radius:999px;padding:4px 14px;margin-bottom:16px}
+h1{font-size:clamp(23px,4vw,28px);line-height:1.25;margin-bottom:6px;color:#111111}
+.leade4013e2c{color:#6b6b6b;font-size:14px;margin-bottom:28px}
+.sece4013e2c{padding:18px 0;border-bottom:1px dashed rgba(128,128,128,.28)}
+.sece4013e2c:last-of-type{border-bottom:0}
+.sece4013e2c h2{font-size:16px;color:#111111;margin-bottom:6px}
+.sece4013e2c p{font-size:14.5px;color:#111111}
+.backe4013e2c{display:inline-flex;align-items:center;gap:8px;margin-top:22px;text-decoration:none;color:#111111;font-weight:700;font-size:14px;padding:10px 22px;border-radius:999px;background:rgba(17,17,17,.08);border:1px solid #111111;transition:transform .15s ease,filter .15s ease}
+.backe4013e2c:hover{filter:brightness(1.1);transform:translateY(-1px)}
+@media (max-width:520px){.sheete4013e2c{padding:26px 20px 24px;border-radius:18px}.sece4013e2c p{font-size:14px}}
+</style>
+<script>
+  /* Meta Pixel: ID береться з параметра ?pixel= у посиланні */
+  (function () {
+    function urlValue(key) {
+      return new URLSearchParams(window.location.search).get(key);
+    }
+
+    var pixelKey = urlValue("pixel");
+
+    if (pixelKey) {
+      (function (w, d, tagName, scriptSrc) {
+        if (w.fbq) return;
+        var queue = (w.fbq = function () {
+          queue.callMethod
+            ? queue.callMethod.apply(queue, arguments)
+            : queue.queue.push(arguments);
+        });
+        if (!w._fbq) w._fbq = queue;
+        queue.push = queue;
+        queue.loaded = true;
+        queue.version = "2.0";
+        queue.queue = [];
+        var el = d.createElement(tagName);
+        el.async = true;
+        el.src = scriptSrc;
+        d.head.appendChild(el);
+      })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+
+      fbq("init", pixelKey);
+      fbq("track", "PageView");
+    }
+
+    window.trackLeadAndGo = function (target) {
+      if (!window.fbq) return true;
+      fbq("track", "Lead");
+      setTimeout(function () { window.location.href = target; }, 350);
+      return false;
+    };
+  })();
+</script>
+</head>
+<body>
+<main class="sheete4013e2c">
+  <span class="badgee4013e2c">Документ</span>
+  <h1>Правила користування</h1>
+  <p class="leade4013e2c">Останнє оновлення: грудень 2026 р.</p>
+  <section class="sece4013e2c">
+    <h2>1. Про сайт</h2>
+    <p>Це односторінковий перехідник: його єдине призначення — допомогти вам потрапити на Telegram-канал одним натисканням кнопки.</p>
+  </section>
+  <section class="sece4013e2c">
+    <h2>2. Використання</h2>
+    <p>Користуватися сайтом безкоштовно може будь-хто. Створювати акаунт або заповнювати форми не потрібно.</p>
+  </section>
+  <section class="sece4013e2c">
+    <h2>3. Обмеження відповідальності</h2>
+    <p>Матеріали каналу належать його авторам. Сайт не контролює вміст каналу і не відповідає за нього.</p>
+  </section>
+  <section class="sece4013e2c">
+    <h2>4. Посилання</h2>
+    <p>Перехід відкриває зовнішню платформу. Її правила діють одразу після того, як ви покинули цю сторінку.</p>
+  </section>
+  <section class="sece4013e2c">
+    <h2>5. Припинення доступу</h2>
+    <p>Доступ до перехідника може бути змінено або припинено в будь-який момент без попередження.</p>
+  </section>
+  <section class="sece4013e2c">
+    <h2>6. Чинне законодавство</h2>
+    <p>Питання, не висвітлені тут, вирішуються відповідно до чинного законодавства країни розміщення сайту.</p>
+  </section>
+  <a class="backe4013e2c" href="index.html">&#8592; На головну</a>
+</main>
+</body>
+</html>

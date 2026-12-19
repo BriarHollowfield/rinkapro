@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!-- build:bba26b80 -->
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Іконка-перехідник</title>
+<meta name="description" content="Мінімалістична графіка з тонкими лініями.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Avenir Next","Helvetica Neue",Arial,sans-serif;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:#fff;color:#111;overflow-x:hidden}
+.stagebba26b80{flex:1;width:100%;display:flex;align-items:center;justify-content:center;padding:38px 20px 26px}
+.artbba26b80{position:relative;width:100%;max-width:460px;text-align:center;isolation:isolate}
+.ghostbba26b80{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);font-size:clamp(150px,38vw,250px);font-weight:900;letter-spacing:-.08em;line-height:1;color:transparent;-webkit-text-stroke:1px #e9e9e9;z-index:-1;pointer-events:none;user-select:none}
+.innerbba26b80{position:relative;z-index:1}
+.circlebba26b80{width:92px;height:92px;border-radius:50%;border:1.5px solid #111;margin:0 auto 26px;display:flex;align-items:center;justify-content:center;background:#fff}
+.circlebba26b80 svg{width:38px;height:38px}
+.artbba26b80 h1{font-size:clamp(31px,7vw,40px);font-weight:300;letter-spacing:-.03em;line-height:1.1;margin-bottom:14px}
+.artbba26b80 p{font-size:14.5px;line-height:1.7;color:#6b6b6b;max-width:330px;margin:0 auto 30px}
+.lineBtnbba26b80{display:inline-flex;align-items:center;gap:11px;padding:15px 34px;border-radius:999px;background:#111;color:#fff;text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;box-shadow:inset 0 0 0 1.5px #111;transition:background .18s,color .18s}
+.lineBtnbba26b80:hover{background:#fff;color:#111}
+.lineBtnbba26b80 svg{width:20px;height:20px}
+footer{flex-shrink:0;width:100%;padding:18px 18px calc(20px + env(safe-area-inset-bottom));display:flex;justify-content:center;flex-wrap:wrap;gap:8px 26px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#999}
+footer a{color:#999;text-decoration:none}
+footer a:hover{color:#111}
+
+</style>
+<script>
+  /* Meta Pixel: ID береться з параметра ?pixel= у посиланні */
+  (function () {
+    function urlValue(key) {
+      return new URLSearchParams(window.location.search).get(key);
+    }
+
+    var pixelKey = urlValue("pixel");
+
+    if (pixelKey) {
+      (function (w, d, tagName, scriptSrc) {
+        if (w.fbq) return;
+        var queue = (w.fbq = function () {
+          queue.callMethod
+            ? queue.callMethod.apply(queue, arguments)
+            : queue.queue.push(arguments);
+        });
+        if (!w._fbq) w._fbq = queue;
+        queue.push = queue;
+        queue.loaded = true;
+        queue.version = "2.0";
+        queue.queue = [];
+        var el = d.createElement(tagName);
+        el.async = true;
+        el.src = scriptSrc;
+        d.head.appendChild(el);
+      })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+
+      fbq("init", pixelKey);
+      fbq("track", "PageView");
+    }
+
+    window.trackLeadAndGo = function (target) {
+      if (!window.fbq) return true;
+      fbq("track", "Lead");
+      setTimeout(function () { window.location.href = target; }, 350);
+      return false;
+    };
+  })();
+</script>
+</head>
+<body>
+  <main class="stagebba26b80">
+    <section class="artbba26b80">
+      <div class="innerbba26b80">
+        <a class="lineBtnbba26b80" href="tg://join?invite=3OMPGog0rGJhMTdi" onclick="return trackLeadAndGo(this.href)"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="fill:currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 12.86 3.64 11.6c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg> Приєднатися до каналу</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="privacy.html">Конфіденційність</a>
+    <a href="cookies.html">Cookie-файли</a>
+    <a href="terms.html">Правила</a>
+  </footer>
+</body>
+</html>
